@@ -1,0 +1,6 @@
+{
+    "_note":  "Auto-managed by vercel-link.ps1. {branch} is replaced by deploy.ps1 with the pushed branch slug.",
+    "productionBranch":  "main",
+    "productionUrl":  "https://ai-portfolio.vercel.app/",
+    "previewUrlTemplate":  "https://ai-portfolio-git-{branch}-3ya3kis-projects.vercel.app/"
+}
